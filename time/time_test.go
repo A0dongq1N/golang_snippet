@@ -25,3 +25,11 @@ func TestTime(t *testing.T) {
 
 	}
 }
+
+func TestUnix(t *testing.T) {
+	now := time.Now()
+	t.Log(now.Unix())
+	t.Log(now.Format("2006-01-02 15:04:05"))
+	r := float64(now.Second()) + float64(now.Nanosecond())/1e9
+	t.Log(r)
+}
