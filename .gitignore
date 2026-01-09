@@ -1,2 +1,5 @@
 redis_snippet/config.env
 .env
+.idea
+.vscode
+.ftp
