@@ -16,5 +16,6 @@ type ctxKey string
 
 func TestContextWithValue(t *testing.T) {
 	ctx := context.WithValue(context.Background(), ctxKey("mykey"), "myvalue")
-	t.Log(ctx.Value(ctxKey("key2")))
+	t.Log(ctx.Value(ctxKey("key2"))) // nil
+	t.Log(ctx.Value(ctxKey("mykey")))
 }
