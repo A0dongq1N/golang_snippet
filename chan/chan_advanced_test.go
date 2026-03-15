@@ -1,7 +1,6 @@
 package chansnippet
 
 import (
-	"sync"
 	"testing"
 	"time"
 )

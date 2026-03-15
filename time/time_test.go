@@ -53,6 +53,17 @@ func TestTimeFunc(t *testing.T) {
 
 func TestTimeFormat(t *testing.T) {
 	now := time.Now()
-	t.Log(now.Format(time.RFC3339))
+	t.Log(now)
 
+}
+
+func TestStringToTime(t *testing.T) {
+	timeStr := "1000-01-01 00:00:00"
+	// 使用与字符串一致的 layout：年-月-日 时:分:秒
+	layout := "2006-01-02 15:04:05"
+	parsedTime, err := time.Parse(layout, timeStr)
+	if err != nil {
+		t.Fatal(err)
+	}
+	t.Log(parsedTime)
 }

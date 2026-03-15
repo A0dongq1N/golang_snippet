@@ -15,5 +15,4 @@ func TestMap(t *testing.T) {
 	for k, v := range a {
 		t.Logf("k=%v, v=%v", k, v)
 	}
-
 }
